@@ -1,3 +1,5 @@
+# Презентация: Экономические и социальные последствия массового внедрения искусственного интеллекта.
+
 # Marp CLI example
 
 [![Open in Visual Studio Code](https://open.vscode.dev/badges/open-in-vscode.svg)](https://open.vscode.dev/yhatt/marp-cli-example)
