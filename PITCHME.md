@@ -32,7 +32,7 @@ footer {
     flex-direction: column;
     justify-content: center;
 }
-footer small {
+footer small, section small {
     font-size: 75%
 }
 section:not([data-class="black-slide"]) footer {
@@ -136,6 +136,13 @@ section::after {
 
 ---
 
+<!-- _footer: 'Число увольнений из международных технологических компаний <small>https://layoffs.fyi/</small>' -->
+
+![bg fit](./assets/images/graph-tech-layoffs-2026.png)
+
+
+---
+
 <!-- _footer: 'Число вакансий в технологической сфере в США <small>https://www.interviewquery.com/p/us-tech-jobs-growth-q1-2026</small>' -->
 
 ![bg fit](./assets/images/graph-it-jobs-usa-2026-03.png)
@@ -144,7 +151,7 @@ section::after {
 
 <!-- _footer: 'Число предложений по работе с требованиями ИИ-навыков <small>https://www.appcast.io/top-recruiting-trends-for-2026-what-ta-leaders-need-to-know-to-stay-ahead</small>' -->
 
-![bg fit](./assets/images/graph-2026-job-aI-skills.jpg)
+![bg fit](./assets/images/graph-2026-job-ai-skills.jpg)
 
 ---
 
@@ -191,6 +198,7 @@ section::after {
 
 <style scoped>section { font-size: 20px; }</style>
 
+<!-- _backgroundColor: white  -->
 
 # Темы для более подробного освещения
 
@@ -206,3 +214,13 @@ section::after {
 ### Presentation system: created by Yuki Hattori ([@yhatt](https://github.com/yhatt))
 
 https://github.com/yhatt/marp-cli-example
+
+---
+
+<!-- _backgroundColor: white  -->
+
+Докладчик: Комаров Дмитрий
+
+d9k@ya.ru
+
+https://vk.com/d9kd9k
