@@ -26,8 +26,14 @@ footer {
 footer small {
     font-size: 75%
 }
-figure {
+
+div[data-marpit-advanced-background-container="true"] figure {
     background-position: var(--background-position) !important;
+}
+
+div[data-marpit-advanced-background-container="true"] figure {
+    /* background-position: var(--background-position) !important; */
+    max-height: calc(100% - 64px) !important;
 }
 </style>
 
@@ -56,7 +62,7 @@ figure {
 <!-- _footer: 'Планируемое строительство атомных электростанций <small>https://www.statista.com/chart/33730/projected-and-currently-operating-nuclear-capacity</small>' -->
 <!-- backgroundPosition: top -->
 
-![bg fit](./assets/images/ig-electricity-nuclear.jpg)
+![bg h:90% fit](./assets/images/ig-electricity-nuclear.jpg)
 
 ---
 
