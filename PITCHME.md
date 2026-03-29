@@ -20,7 +20,7 @@ _paginate: false
 footer {
     font-size: 0.6em;
     line-height: 1.1em;
-    bottom: 8px;
+    bottom: 4px;
     display: flex;
     /* align-items: center; */
     height: 3.2em;
@@ -45,6 +45,15 @@ section[data-background-position="top"] div[data-marpit-advanced-background-cont
     position: absolute !important;
     top: 0 !important;
 }
+
+section[data-background-position="top"] div[data-marpit-advanced-background-container="true"] figure {
+    max-height: calc(100% - 12px) !important;
+}
+
+/** page counter */
+section::after {
+  bottom: 12px;
+}
 </style>
 
 <!-- _class: title-academic -->
@@ -68,11 +77,49 @@ section[data-background-position="top"] div[data-marpit-advanced-background-cont
 
 ---
 
+<!-- backgroundColor: white  -->
+
+# Сдувание "пузыря" или очередная ИИ-зима?
+
+- Развитие ИИ началось ещё с появления перцептрона в 1950-х и претерпевало уже несколько периодов замедления развития (т. н. ИИ-зим).
+
+---
+
 <!-- #_class: black-slide -->
 <!-- _footer: 'Планируемое строительство атомных электростанций <small>https://www.statista.com/chart/33730/projected-and-currently-operating-nuclear-capacity</small>' -->
 <!-- backgroundPosition: top -->
 
-![bg h:90% fit](./assets/images/ig-electricity-nuclear.jpg)
+![bg fit](./assets/images/ig-electricity-nuclear.jpg)
+
+---
+
+<!-- backgroundColor: white  -->
+
+# Рост потребности в электроэнергии
+
+- Новые датацентры, которые потребовались для обучения ИИ, требуют огромное количество электроэнергии.
+- Резервные мощности уже задействованы, цены на электроэнергию растут.
+- Только атомная энергетика способна увеличить мощность с хорошим запасом и дать дешёвую электроэнергию, чтобы окупалось.
+- Однако строительство атомных электростанций - дело медленное и дорогое.
+- У Китая с его наполовину командно-административной экономикой есть все шансы вырваться вперёд.
+- Экспериментирование с передвижными мини-атомными-электростанциями на базе грузовиков.
+
+---
+
+<!-- _footer: 'Цена за оперативную память <small>https://pcpartpicker.com/trends/price/memory/</small>' -->
+<!-- backgroundPosition: top -->
+
+![bg fit](./assets/images/graph-ram-price-2x32gb.png)
+
+---
+
+<!-- backgroundColor: white  -->
+
+# Увеличение цен на компьютерные комплектующие
+
+- Оперативная память и видеокарты скупаются разработчиками ИИ
+- Обыватели, которые не хотят покупать ПК по завышенной цене, будут вынуждены покупать подписки на стриминг игр с сервера
+    - Улучшение покрытия 5G-сетями этому дополнительно способствует
 
 ---
 
@@ -90,6 +137,6 @@ Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrok
 
 ![bg 40% opacity blur](https://avatars1.githubusercontent.com/u/3993388?v=4)
 
-### Created by Yuki Hattori ([@yhatt](https://github.com/yhatt))
+### Presentation system: created by Yuki Hattori ([@yhatt](https://github.com/yhatt))
 
 https://github.com/yhatt/marp-cli-example
