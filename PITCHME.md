@@ -15,6 +15,11 @@ _paginate: false
 <style>
 :root {
     --marpx-theme-background-color: #e8f4ff;
+    --marpx-quote-background-color: #fff;
+    /* --marpx-title_academic-background-color: #e8f4ff; */
+    --marpx-title_academic-background-color: #fff;
+    /* --marpx-title_academic-border-color: var(--scarletRed-500); */
+    --marpx-title_academic-border-color: transparent;
 }
 
 footer {
@@ -57,7 +62,6 @@ section::after {
 </style>
 
 <!-- _class: title-academic -->
-<!-- _backgroundColor: white  -->
 
 ![bg left:33%](./assets/images/artificial-brain.jpg)
 
@@ -68,16 +72,26 @@ section::after {
 <div class="organization"  > ЛКСМ РФ (Ленинский коммунистический союз молодёжи Российской Федерации) </div>
 
 ---
+<!-- backgroundPosition: top -->
+<!-- _class: quote -->
+<!-- _backgroundColor: white  -->
+
+«Возможно, инвестиция 30 миллиардов долларов в OpenAI будет последней»
+
+/ Исполнительный директор NVidia Дженсен Хуанг, 4 марта 2026
+
+<small>https://www.cnbc.com/2026/03/04/nvidia-huang-openai-investment.html</small>
+
+---
 
 <!--# _class: black-slide -->
 <!-- _footer: 'История развития ИИ <small>https://medium.com/@lmpo/a-brief-history-of-ai-with-deep-learning-26f7948bc87b</small>' -->
-<!-- backgroundPosition: top -->
 
 ![bg fit](./assets/images/ig-ai-golden-ages.jpg)
 
 ---
 
-<!-- backgroundColor: white  -->
+<!-- _backgroundColor: white  -->
 
 # Сдувание "пузыря" или очередная ИИ-зима?
 
@@ -87,13 +101,12 @@ section::after {
 
 <!-- #_class: black-slide -->
 <!-- _footer: 'Планируемое строительство атомных электростанций <small>https://www.statista.com/chart/33730/projected-and-currently-operating-nuclear-capacity</small>' -->
-<!-- backgroundPosition: top -->
 
 ![bg fit](./assets/images/ig-electricity-nuclear.jpg)
 
 ---
 
-<!-- backgroundColor: white  -->
+<!-- _backgroundColor: white  -->
 
 # Рост потребности в электроэнергии
 
@@ -107,13 +120,13 @@ section::after {
 ---
 
 <!-- _footer: 'Цена за оперативную память <small>https://pcpartpicker.com/trends/price/memory/</small>' -->
-<!-- backgroundPosition: top -->
+<!-- _backgroundPosition: top -->
 
 ![bg fit](./assets/images/graph-ram-price-2x32gb.png)
 
 ---
 
-<!-- backgroundColor: white  -->
+<!-- _backgroundColor: white  -->
 
 # Увеличение цен на компьютерные комплектующие
 
@@ -123,15 +136,68 @@ section::after {
 
 ---
 
+<!-- _footer: 'Число вакансий в технологической сфере в США <small>https://www.interviewquery.com/p/us-tech-jobs-growth-q1-2026</small>' -->
+
+![bg fit](./assets/images/graph-it-jobs-usa-2026-03.png)
+
+---
+
+<!-- _footer: 'Число предложений по работе с требованиями ИИ-навыков <small>https://www.appcast.io/top-recruiting-trends-for-2026-what-ta-leaders-need-to-know-to-stay-ahead</small>' -->
+
+![bg fit](./assets/images/graph-2026-job-aI-skills.jpg)
+
+---
+
+<!-- _backgroundColor: white  -->
+
+# Восстановление предложений по работе
+
+- Предложения по работе в технологических сферах восстанавливаются
+- Однако всё больший процент вакансий требует от работника умения работать с ИИ
+
+---
+
+<!-- _backgroundColor: white  -->
+
 <style scoped>section { font-size: 20px; }</style>
 
-# Header 1
-## Header 2
-### Header 3
+# Анализ перспективы замены человека
 
-<details>__TEST__</details>
+- Видео "ИИ не справляется с 96% задач" ("AI Fails at 96% of Jobs") от ColdFusion
+- https://www.youtube.com/watch?v=z3kaLM8Oj4o
+- 1:00 ИИ — инструмент, экономящий время, а не замена челвоека
+- Хуже человека на 96% задания для фрилансеров
+- 3:30 Проблемы с честностью, неполностью сделанные задания, низкое непрофессиональное качество
+- 4:00 Несоответствия в работе. Искажение 3D-интерьера на разных проекциях.
+- 4:40 Где ИИ справился неплохо?
+<div class=multicolumn vcenter><div align=center>
 
-Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes.
+-
+  - Из сфер: рекламная и развлекательная
+  - Работа с аудио и изображениями
+  - Написание текстов
+  - Извлечение данных и веб-скрейпинг
+</div><div align=center>
+
+-
+    - Создание рекламы и логотипов
+    - Инфографика с помощью простого кода
+    - Написание отчетов
+    - Создание видео
+</div></div>
+- Но человеческий контроль ИИ по-прежнему необходим.
+
+---
+
+<style scoped>section { font-size: 20px; }</style>
+
+
+# Темы для более подробного освещения
+
+- Политические взгляды в IT: Молдбаг (тёмное просвещение), Устойчивое развитие
+- ИИ-психозы
+- Массовое слежение
+- Конкретные примеры увольнений и чем всё закончилось
 
 ---
 
