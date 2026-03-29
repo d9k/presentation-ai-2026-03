@@ -13,6 +13,10 @@ _paginate: false
 ---
 
 <style>
+:root {
+    --marpx-theme-background-color: #e8f4ff;
+}
+
 footer {
     font-size: 0.6em;
     line-height: 1.1em;
@@ -26,14 +30,20 @@ footer {
 footer small {
     font-size: 75%
 }
+section:not([data-class="black-slide"]) footer {
+    color: #000;
+}
 
 div[data-marpit-advanced-background-container="true"] figure {
     background-position: var(--background-position) !important;
 }
 
-div[data-marpit-advanced-background-container="true"] figure {
+section[data-background-position="top"] div[data-marpit-advanced-background-container="true"] {
     /* background-position: var(--background-position) !important; */
     max-height: calc(100% - 64px) !important;
+    background-color: #fff !important;
+    position: absolute !important;
+    top: 0 !important;
 }
 </style>
 
@@ -50,7 +60,7 @@ div[data-marpit-advanced-background-container="true"] figure {
 
 ---
 
-<!-- _class: black-slide -->
+<!--# _class: black-slide -->
 <!-- _footer: 'История развития ИИ <small>https://medium.com/@lmpo/a-brief-history-of-ai-with-deep-learning-26f7948bc87b</small>' -->
 <!-- backgroundPosition: top -->
 
@@ -58,7 +68,7 @@ div[data-marpit-advanced-background-container="true"] figure {
 
 ---
 
-<!-- _class: black-slide -->
+<!-- #_class: black-slide -->
 <!-- _footer: 'Планируемое строительство атомных электростанций <small>https://www.statista.com/chart/33730/projected-and-currently-operating-nuclear-capacity</small>' -->
 <!-- backgroundPosition: top -->
 
@@ -75,67 +85,6 @@ div[data-marpit-advanced-background-container="true"] figure {
 <details>__TEST__</details>
 
 Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes. Few more keystrokes.
-
----
-
-![bg opacity](./assets/gradient.jpg)
-
-# <!--fit--> Marp CLI example
-
-Hosting Marp slide deck on the web
-
-https://github.com/yhatt/marp-cli-example
-
-<style scoped>a { color: #36c; }</style>
-
-<!-- This is presenter note. You can write down notes through HTML comment. -->
-
----
-
-![Marp bg 60%](https://raw.githubusercontent.com/marp-team/marp/master/marp.png)
-
----
-
-<!-- _backgroundColor: "#123" -->
-<!-- _color: "#fff" -->
-
-##### <!--fit--> [Marp CLI](https://github.com/marp-team/marp-cli) + [GitHub Pages](https://github.com/pages) | [Netlify](https://www.netlify.com/) | [Vercel](https://vercel.com/)
-
-##### <!--fit--> 👉 The easiest way to host<br />your Marp deck on the web
-
----
-
-![bg right 60%](https://icongr.am/octicons/mark-github.svg)
-
-## **[GitHub Pages](https://github.com/pages)**
-
-#### Ready to write & host your deck!
-
-[![Use this as template h:1.5em](https://img.shields.io/badge/-Use%20this%20as%20template-brightgreen?style=for-the-badge&logo=github)](https://github.com/yhatt/marp-cli-example/generate)
-
----
-
-![bg right 60%](https://icongr.am/simple/netlify.svg?colored)
-
-## **[Netlify](https://www.netlify.com/)**
-
-#### Ready to write & host your deck!
-
-[![Deploy to Netlify h:1.5em](./assets/netlify-deploy-button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/yhatt/marp-cli-example)
-
----
-
-![bg right 60%](https://icongr.am/simple/zeit.svg)
-
-## **[Vercel](https://vercel.com/)**
-
-#### Ready to write & host your deck!
-
-[![Deploy to Vercel h:1.5em](https://vercel.com/button)](https://vercel.com/import/project?template=https://github.com/yhatt/marp-cli-example)
-
----
-
-### <!--fit--> :ok_hand:
 
 ---
 
